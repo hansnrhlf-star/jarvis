@@ -1,0 +1,1 @@
+{"name":"zipzy-api","private":true,"type":"module","scripts":{"dev":"tsx --env-file=../../.env src/server.ts","test":"tsx --test test/*.test.ts","build":"tsc"},"dependencies":{"@supabase/supabase-js":"^2.121.0","openai":"^7.82.1"},"devDependencies":{"@types/node":"^26.6.12","tsx":"^4.23.16","typescript":"^7.1.2"}}
